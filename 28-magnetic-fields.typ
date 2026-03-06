@@ -1,4 +1,4 @@
-#import "@local/vixi-template:1.0.0": *
+#import "template.typ": *
 
 *Magnetic Fields*
 
@@ -161,32 +161,3 @@ $
   dif vc(F)_b & = i dif vc(L) times vc(B) \
   vc(F)_b & = i integral.cont dif vc(L) times vc(B) #h(1cm) ("integrate both sides")
 $
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
